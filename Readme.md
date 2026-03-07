@@ -36,9 +36,9 @@ all of them can be downloaded in a signle command also
 
 ```pip install scikit-learn seaborn```
 
-### Step-2 Integration with pycharm
+### Step-2 Integration with pycharm (for free tools use jupyter notebook)
 
-Please note this is paid one (30 day trial). Better opt out for something different like vs code or Jupyter notebooks
+Please note this is paid one (30 day trial). Better opt out for something different like vs code or Jupyter notebooks.
 Skip this if you are going to use Jupyter
 [Install Pycharm](https://www.jetbrains.com/pycharm/data-science/?var=anaconda) form Jetbranins either thorugh anaconda navigator or directly form the jetbranins website.
 
@@ -46,33 +46,11 @@ Install notebook (Jupyter)
 ```conda install notebook```
 
 ### Open form Jupyter notebook
-
+To open the jupyter notebok use the below command and go to browser.
 ```jupyter notebook```
-### Starting the project
 
-1. Click File -> new notebook
-2. Import the dependancies. 
-```
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
-```
-#### Data set notes
+## Step-3 Continue on jupyter notebook
+Now continue with `TITANIC_WORK.ipynb` what is provided in the project which will guide how to analyse the provided train data, clean the data and build a appropriate model with this data and finally to test with the given test data.
 
-**Variable Notes**
+## Step-4
 
-**pclass:** A proxy for socio-economic status (SES)
-- 1st = Upper
-- 2nd = Middle
-- 3rd = Lower
-
-**age:** Age is fractional if less than 1. If the age is estimated, is it in the form of xx.5
-
-**sibsp:** The dataset defines family relations in this way...
-- Sibling = brother, sister, stepbrother, stepsister
-- Spouse = husband, wife (mistresses and fiancés were ignored)
-
-**parch:** The dataset defines family relations in this way...
-- Parent = mother, father
-- Child = daughter, son, stepdaughter, stepson
-Some children travelled only with a nanny, therefore parch=0 for them.
