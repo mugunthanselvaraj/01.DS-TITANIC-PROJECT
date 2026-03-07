@@ -54,3 +54,6 @@ Now continue with `TITANIC_WORK.ipynb` what is provided in the project which wil
 
 ## Step-4
 
+- Go to [Titanic competition](https://www.kaggle.com/competitions/titanic) and click 'Submit Prediction' button.
+- Upload the 'preditions.csv' file which was generated from our python project (jupyter notebook).
+- You can get any public score which is decent enough if it is above `0.7`!
