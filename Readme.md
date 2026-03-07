@@ -1,5 +1,5 @@
 # Titanic project
-This is my starting project to learn datascience and modelling through Kaggles challenge on [Titanic survival problem](https://www.kaggle.com/competitions/titanic)
+This is my starting project to learn datascience and machine learning modelling through Kaggles challenge on [Titanic survival problem](https://www.kaggle.com/competitions/titanic)
 ## Steps to start
 1. [Install Anaconda](https://www.anaconda.com/download-success) - a tool to run the Jupyter notebook
 2. Jupyter notebook can be used to develop run the data science AI projects.
