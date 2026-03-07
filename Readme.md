@@ -45,7 +45,7 @@ Skip this if you are going to use Jupyter
 Install notebook (Jupyter)
 ```conda install notebook```
 
-### Open form Jupyter notebook
+### Open Jupyter notebook
 To open the jupyter notebok use the below command and go to browser.
 ```jupyter notebook```
 
